@@ -5,7 +5,7 @@ from data.config import hello,USE_PROXY
 import asyncio
 import os
 
-async def main():
+async def main(@):
     print(hello)
     action = int(input('Выберите действие:\n1. Начать сбор монет\n2. Создать сессию\n>'))
     
